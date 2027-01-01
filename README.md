@@ -2,6 +2,21 @@
 
 Download videos and images from Instagram, Threads and X. Paste a link, parse the media, and save it locally. For personal backup and research only.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/ins.jpg" width="240" alt="Instagram image post"></td>
+    <td align="center"><img src="screenshots/ins-grid.jpg" width="240" alt="Pick images to download"></td>
+    <td align="center"><img src="screenshots/x.jpg" width="240" alt="X video with quality options"></td>
+  </tr>
+  <tr>
+    <td align="center">Instagram</td>
+    <td align="center">Pick images</td>
+    <td align="center">X video</td>
+  </tr>
+</table>
+
 ## Features
 
 - Paste a post link from Instagram, Threads or X — share links work too
