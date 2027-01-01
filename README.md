@@ -6,14 +6,14 @@ Download videos and images from Instagram, Threads and X. Paste a link, parse th
 
 <table>
   <tr>
-    <td align="center"><img src="ins.jpg" width="240" height="427" alt="Instagram image post"></td>
-    <td align="center"><img src="ins-grid.jpg" width="240" height="427" alt="Pick images to download"></td>
-    <td align="center"><img src="x.jpg" width="240" height="427" alt="X video with quality options"></td>
+    <td align="center" width="33%"><img src="ins.jpg" width="240" height="427" alt="Instagram image post"></td>
+    <td align="center" width="33%"><img src="ins-grid.jpg" width="240" height="427" alt="Pick images to download"></td>
+    <td align="center" width="33%"><img src="x.jpg" width="240" height="427" alt="X video with quality options"></td>
   </tr>
   <tr>
-    <td align="center">Instagram</td>
-    <td align="center">Pick images</td>
-    <td align="center">X video</td>
+    <td align="center" width="33%">Instagram</td>
+    <td align="center" width="33%">Pick images</td>
+    <td align="center" width="33%">X video</td>
   </tr>
 </table>
 
